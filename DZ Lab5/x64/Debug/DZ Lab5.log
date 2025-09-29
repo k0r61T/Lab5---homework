@@ -1,0 +1,4 @@
+﻿  kontrol'niy primer.c
+C:\Users\Ярослав\Desktop\Новая папка\DZ Lab5\DZ Lab5\kontrol'niy primer.c(10,21): warning C4244: инициализация: преобразование "double" в "float", возможна потеря данных
+C:\Users\Ярослав\Desktop\Новая папка\DZ Lab5\DZ Lab5\kontrol'niy primer.c(10,51): warning C4305: инициализация: усечение из "double" в "float"
+  DZ Lab5.vcxproj -> C:\Users\Ярослав\Desktop\Новая папка\DZ Lab5\x64\Debug\DZ Lab5.exe
